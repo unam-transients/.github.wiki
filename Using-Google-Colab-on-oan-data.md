@@ -75,7 +75,7 @@ You can install additional packages here. The runtime should pick them up automa
 
 2. Click on the “Connect” button in the upper right and select “Connect to a local runtime”. Paste the URL above and click on “Connect”.
 
-You are now running a Google Colab notebook (i.e., stored in your Google Drive) with a runtime on oan-data (i.e., with access to the data files in /nas).
+You are now running a Google Colab notebook (i.e., stored in your Google Drive) with a runtime on oan-data (i.e., with access to the data files in /nas). You can verify this by running `!uname -n` in a cell; it should produce “oan-data”.
 
 # See Also
 
