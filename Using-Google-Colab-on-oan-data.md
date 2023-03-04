@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes how to use Google Colab with a runtime on the own-data server. One advantage of this is that your runtime has access to the raw and reduced data.
+This page describes how to use Google Colab with a runtime on the oan-data server. One advantage of this is that your runtime has access to the raw and reduced data.
 
 # Initial Set-Up
 
